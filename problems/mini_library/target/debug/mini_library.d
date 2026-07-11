@@ -1,0 +1,1 @@
+C:\Users\ShubhamSingh\Documents\GitHub\2026\problem_solving_rust\problems\mini_library\target\debug\mini_library.exe: C:\Users\ShubhamSingh\Documents\GitHub\2026\problem_solving_rust\problems\mini_library\src\main.rs
