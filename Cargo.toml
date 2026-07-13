@@ -1,5 +1,5 @@
 [workspace]
-members = [
+members = ["problems/count_words",
     "problems/longest_string",
     "problems/mini_library",
 ]
