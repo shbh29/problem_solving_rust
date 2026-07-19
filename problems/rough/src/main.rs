@@ -1,14 +1,22 @@
-
+use std::cmp::Reverse;
 #[derive(Debug)]
-struct A {
-    b: usize,
-    c: String,
+struct a {
+    v: usize,
 }
 
 fn main() {
-    let a = A {b: 1, c: "abc".to_string() };
+    let a = a {v:5};
+    println!("Reverse: {:?}", std::cmp::Reverse(&a));
 
-    // a.b = 2; This helped me build better understandhing that any member variable if modified in struct type then the struct object must be marked mutable. 
-    println!("A: {:?}", a);
-    
+    println!("value: {:?}", a);
+    // This program helped me understand the relation between borrowing an immutable reference and using the Clone method.
+
+    let mut bh = std::collections::BinaryHeap::new();
+    bh.push(Reverse(2));
+    bh.push(Reverse(5));
+    bh.push(Reverse(1));
+
+    for i in 1..4 {
+        println!("Peek {i}: {:?}", bh.pop());
+    }
 }
