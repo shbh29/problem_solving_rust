@@ -1,6 +1,6 @@
 [workspace]
 members = ["problems/count_words",
     "problems/longest_string", "problems/longest_word", "problems/meetings_allocate",
-    "problems/mini_library", "problems/parse_numbers",
+    "problems/mini_library", "problems/parse_numbers", "problems/rough",
 ]
 resolver = "2"
